@@ -1,0 +1,2244 @@
+<!DOCTYPE html>
+<html lang="hi" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSC 24×7 — Har Seva, Har Pal | Akhilesh Yadav Digital Seva Kendra, Dhamar, Ara</title>
+  <meta name="description" content="CSC 24×7 Digital Seva Kendra, Dhamar, Ara Muffasil, Bhojpur, Bihar (802156). VLE Akhilesh Yadav (CSC ID: 271723160010). PAN Card, RTPS Jati/Aay/Niwas, Ayushman Card, VKSU Forms, AEPS Banking & WhatsApp Booking." />
+  <meta name="keywords" content="CSC Center Dhamar Ara, Digital Seva Kendra Ara Muffasil, Akhilesh Yadav CSC Bhojpur, RTPS Bihar Ara, PAN Card Center Ara, VKSU Form Online Dhamar 802156" />
+  <meta name="author" content="Akhilesh Yadav — VLE CSC 24x7" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="CSC 24×7 — Har Seva, Har Pal | Dhamar, Ara, Bhojpur" />
+  <meta property="og:description" content="Online Government Services, Document Checklist, UPI Payment & Instant WhatsApp Booking at Dhamar, Ara Muffasil, Bhojpur." />
+  <meta property="og:type" content="website" />
+
+  <!-- Dynamic Favicon matching CSC 24x7 Emblem -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231e3a8a'/%3E%3Cstop offset='50%25' stop-color='%230d9488'/%3E%3Cstop offset='100%25' stop-color='%23f97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='26' fill='url(%23g)'/%3E%3Cpolygon points='60,18 35,66 49,66 60,44 71,66 85,66' fill='%23fb923c'/%3E%3Cpath d='M30 72 L52 86 L68 72 L90 100 L75 100 L64 82 L56 82 L45 100 L30 100 Z' fill='%23ffffff'/%3E%3C/svg%3E" />
+
+  <!-- LocalBusiness Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GovernmentOffice",
+    "name": "CSC 24x7 — Har Seva, Har Pal (Digital Seva Kendra)",
+    "alternateName": "Akhilesh Yadav CSC Center Dhamar Ara",
+    "telephone": "+91-7903863626",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dhamar, Ara Muffasil",
+      "addressLocality": "Ara",
+      "addressRegion": "Bihar",
+      "postalCode": "802156",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 08:00-20:00"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.4); border-radius: 9999px; }
+    .brand-gradient {
+      background: linear-gradient(135deg, #172554 0%, #1e3a8a 45%, #0f766e 82%, #ea580c 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans antialiased selection:bg-indigo-600 selection:text-white transition-colors duration-200">
+
+  <!-- 1. TOP LIVE IST CLOCK & INTERACTIVE CALENDAR BAR -->
+  <div class="bg-slate-900 text-slate-100 border-b border-slate-800 text-xs">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>24×7 Online Booking Open</span>
+        </span>
+        <span class="text-slate-300 hidden sm:inline">📍 Dhamar, Ara Muffasil, Bhojpur (802156)</span>
+      </div>
+
+      <div class="flex items-center gap-2.5 ml-auto">
+        <div class="flex items-center gap-1.5 font-mono bg-slate-800 px-2.5 py-1 rounded-lg border border-slate-700 text-amber-300 font-bold">
+          <span>🕒</span>
+          <span id="live-ist-clock">Loading IST...</span>
+        </div>
+        <button onclick="toggleCalendarDrawer()" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition cursor-pointer">
+          <span>📅</span>
+          <span id="live-ist-date">Calendar</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Monthly Calendar Drawer -->
+  <div id="calendar-drawer" class="hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-lg">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <div class="lg:col-span-7 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-2xl p-4">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <button onclick="changeCalendarMonth(-1)" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-bold hover:bg-slate-100 cursor-pointer">◀ Prev</button>
+            <h3 id="cal-month-title" class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">December 2026</h3>
+            <button onclick="changeCalendarMonth(1)" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-bold hover:bg-slate-100 cursor-pointer">Next ▶</button>
+          </div>
+          <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-extrabold text-slate-500 dark:text-slate-400 mb-1.5">
+            <div class="text-rose-600">SUN</div><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div>SAT</div>
+          </div>
+          <div id="cal-days-grid" class="grid grid-cols-7 gap-1 text-center text-xs"></div>
+        </div>
+
+        <div class="lg:col-span-5 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-extrabold text-slate-900 dark:text-white">📌 Shop Timing & Important Dates</h4>
+            <button onclick="toggleCalendarDrawer()" class="text-xs font-bold text-slate-500 hover:text-slate-800 dark:hover:text-white cursor-pointer">✕ Close</button>
+          </div>
+          <div id="cal-selected-info" class="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800 text-xs text-indigo-900 dark:text-indigo-200 font-semibold">
+            Click any date on the calendar to inspect Bihar Holidays or Form Deadlines.
+          </div>
+          <ul class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
+            <li>• <strong>Shop Counter Hours:</strong> 8:00 AM – 8:00 PM (All 7 Days)</li>
+            <li>• <strong>WhatsApp & Online Booking:</strong> 24×7 Active</li>
+            <li>• <strong>10 Dec 2026:</strong> VKSU UG Sem-VII & BCA Exam Form Deadline</li>
+            <li>• <strong>25 Dec 2026:</strong> Christmas (Bank Holiday — AEPS Cash Open)</li>
+            <li>• <strong>28 Dec 2026:</strong> BPSC TRE 4.0 Teacher Recruitment Last Date</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. STICKY MAIN NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-xs">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+      <!-- Brand Emblem + Title -->
+      <a href="#" class="flex items-center gap-2.5 group shrink-0">
+        <div id="nav-logo-slot" class="w-11 h-11 rounded-xl overflow-hidden shadow-sm ring-1 ring-slate-200 dark:ring-slate-700 shrink-0">
+          <!-- Custom Geometric Handshake 'A' CSC 24x7 SVG Logo -->
+          <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="navBgGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e3a8a" />
+                <stop offset="55%" stop-color="#0d9488" />
+                <stop offset="100%" stop-color="#f97316" />
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" fill="url(#navBgGrad)" />
+            <circle cx="60" cy="54" r="34" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="3" />
+            <polygon points="60,18 37,62 49,62 60,40 71,62 83,62" fill="#fb923c" />
+            <path d="M32 66 L52 79 L68 66 L88 94 L74 94 L64 77 L56 77 L46 94 L32 94 Z" fill="#ffffff" />
+            <text x="60" y="111" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="900" font-size="13">CSC 24×7</text>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="text-base sm:text-lg font-black tracking-tight text-slate-900 dark:text-white leading-none">CSC 24×7</span>
+            <span class="hidden sm:inline-block px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300">HAR SEVA, HAR PAL</span>
+          </div>
+          <div class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5">
+            Akhilesh Yadav • Digital Seva Kendra
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Section Links -->
+      <nav class="hidden lg:flex items-center gap-1 text-xs font-bold text-slate-700 dark:text-slate-200">
+        <a href="#about" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">About Me</a>
+        <a href="#services" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">Services & Docs</a>
+        <a href="#payment" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">UPI Payment</a>
+        <a href="#booking" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">WhatsApp Booking</a>
+        <a href="#tracker" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">Check Status</a>
+        <a href="#history" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">History</a>
+        <a href="#location" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">Map</a>
+      </nav>
+
+      <!-- Action Utility Controls -->
+      <div class="flex items-center gap-1.5">
+        <button onclick="openCloudSyncModal()" id="cloud-status-btn" title="Google Sheets Live Sync" class="inline-flex items-center gap-1 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition cursor-pointer">
+          <span>☁️</span>
+          <span class="hidden sm:inline" id="cloud-badge-text">Sync</span>
+        </button>
+
+        <button onclick="openLogoCustomizerModal()" title="Upload Custom PNG Logo" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-bold border border-slate-200 dark:border-slate-700 transition cursor-pointer">
+          🖼️
+        </button>
+
+        <button onclick="toggleLanguage()" id="lang-btn" class="px-2.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold border border-indigo-200 dark:border-indigo-800 transition cursor-pointer">
+          EN / हिं
+        </button>
+
+        <button onclick="toggleTheme()" id="theme-btn" title="Switch Dark / Light Mode" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-bold border border-slate-200 dark:border-slate-700 transition cursor-pointer">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Quick Scroll Strip -->
+    <div class="lg:hidden flex items-center gap-1.5 overflow-x-auto px-3 py-2 border-t border-slate-100 dark:border-slate-800 text-xs font-bold whitespace-nowrap bg-slate-50/70 dark:bg-slate-900">
+      <a href="#about" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">👤 About Me</a>
+      <a href="#services" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">📋 Services</a>
+      <a href="#booking" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white">💬 Book Now</a>
+      <a href="#tracker" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white">🔍 Check Status</a>
+      <a href="#payment" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">💳 UPI QR</a>
+      <a href="#history" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">🧾 History</a>
+      <a href="#location" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">📍 Map</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 py-6 space-y-8">
+
+    <!-- 3. HERO & VLE TRUST CARD (CRISP, HIGH CONTRAST & READABLE) -->
+    <section class="brand-gradient rounded-3xl p-5 sm:p-8 text-white shadow-xl relative overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
+        <!-- Left Copy & Actions -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-xs border border-white/25 text-xs font-bold text-amber-200">
+            <span>🇮🇳</span>
+            <span>Authorized Common Service Center • Digital India</span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight" data-i18n="heroTitle">
+            CSC 24×7 — हर सेवा, हर पल आपके साथ
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-100/90 leading-relaxed max-w-2xl" data-i18n="heroSubtitle">
+            घर बैठे अपने दस्तावेज़ (Documents) चेक करें, ऑनलाइन UPI पेमेंट करें, और सीधे WhatsApp पर अपनी सेवा बुक करें। PAN कार्ड, जाति/आय/निवास प्रमाण पत्र, आयुष्मान कार्ड, VKSU कॉलेज फॉर्म व बैंकिंग सेवाएं।
+          </p>
+
+          <!-- Primary Hero CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#booking" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm shadow-lg transition">
+              <span>💬</span>
+              <span data-i18n="btnHeroBook">WhatsApp पर बुक करें</span>
+            </a>
+            <a href="#tracker" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white text-slate-900 hover:bg-slate-100 font-extrabold text-sm shadow-md transition">
+              <span>🔍</span>
+              <span data-i18n="btnHeroTrack">आवेदन स्टेटस देखें</span>
+            </a>
+            <a href="tel:7903863626" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-sm transition">
+              <span>📞</span>
+              <span>7903863626</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right VLE Profile & Emblem Card -->
+        <div class="lg:col-span-5 bg-white/95 dark:bg-slate-900/95 text-slate-900 dark:text-white rounded-2xl p-5 shadow-xl border border-white/40 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div id="hero-logo-slot" class="w-16 h-16 rounded-2xl overflow-hidden shadow-md shrink-0 ring-2 ring-indigo-500/30">
+              <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="heroBgGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e3a8a" />
+                    <stop offset="55%" stop-color="#0d9488" />
+                    <stop offset="100%" stop-color="#f97316" />
+                  </linearGradient>
+                </defs>
+                <rect width="120" height="120" fill="url(#heroBgGrad)" />
+                <circle cx="60" cy="52" r="35" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3" />
+                <polygon points="60,16 36,61 48,61 60,38 72,61 84,61" fill="#fb923c" />
+                <path d="M31 65 L52 78 L68 65 L89 93 L75 93 L64 76 L56 76 L45 93 L31 93 Z" fill="#ffffff" />
+                <text x="60" y="109" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="900" font-size="13">CSC 24×7</text>
+              </svg>
+            </div>
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                ✓ VERIFIED CSC CENTER
+              </span>
+              <h2 class="text-lg font-black text-slate-900 dark:text-white mt-0.5">Akhilesh Yadav</h2>
+              <p class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">CSC ID: 271723160010</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800">
+              <div class="text-slate-500 dark:text-slate-400">📍 स्थान (Location)</div>
+              <div class="font-bold mt-0.5">Dhamar, Ara Muffasil, Bhojpur (802156)</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800">
+              <div class="text-slate-500 dark:text-slate-400">📞 हेल्पलाइन (Helpline)</div>
+              <div class="font-bold mt-0.5">7903863626<br/>9708650037</div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-1 border-t border-slate-200 dark:border-slate-800 text-xs">
+            <span class="font-semibold text-slate-600 dark:text-slate-300">✉️ handlewithcare607@gmail.com</span>
+            <a href="#about" class="font-extrabold text-indigo-600 dark:text-indigo-400 hover:underline">About VLE →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. ABOUT ME & OUR CSC CENTER PROFILE SECTION -->
+    <section id="about" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+        <!-- Left: VLE Portrait Photo Card -->
+        <div class="lg:col-span-4 flex flex-col items-center">
+          <div class="relative w-full max-w-[270px] rounded-2xl overflow-hidden border-2 border-indigo-500/30 shadow-lg bg-slate-100 dark:bg-slate-800">
+            <img
+              id="vle-profile-photo"
+              src="akhilesh-yadav.jpg"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x480/1e3a8a/ffffff?text=Akhilesh+Yadav%0ACSC+VLE';"
+              alt="Akhilesh Yadav — Authorized CSC VLE Dhamar Ara Bhojpur"
+              class="w-full h-72 sm:h-80 object-cover object-top"
+            />
+            <div class="bg-gradient-to-t from-slate-950 via-slate-900/90 to-transparent p-3.5 text-white -mt-16 relative z-10">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-base font-black leading-tight">Akhilesh Yadav</div>
+                  <div class="text-[11px] font-mono text-amber-300 font-bold">CSC ID: 271723160010</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-emerald-500 text-slate-950 text-[10px] font-black">VLE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instant Photo Attach / Change Control -->
+          <div class="mt-3 flex items-center gap-2">
+            <label class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 dark:hover:bg-indigo-900 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 text-xs font-extrabold cursor-pointer transition">
+              <span>📸</span>
+              <span>Attach / Change Photo</span>
+              <input type="file" accept="image/*" class="hidden" onchange="handleVlePhotoUpload(event)" />
+            </label>
+            <button type="button" id="reset-vle-photo-btn" onclick="resetVlePhoto()" class="hidden px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold cursor-pointer">
+              ↺
+            </button>
+          </div>
+          <p class="text-[10px] text-slate-400 dark:text-slate-500 mt-1 text-center">
+            Tip: Live folder me apni photo ka naam <code class="font-mono">akhilesh-yadav.jpg</code> rakhein.
+          </p>
+        </div>
+
+        <!-- Right: About Me & CSC Center Description -->
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/80 border border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold">
+            <span>🤝</span>
+            <span>About Me & Our Digital Seva Kendra</span>
+          </div>
+
+          <h2 class="text-xl sm:text-3xl font-black text-slate-900 dark:text-white leading-tight" data-i18n="aboutTitle">
+            नमस्ते! मैं अखिलेश यादव — आपका विश्वसनीय CSC & Digital Seva साथी
+          </h2>
+
+          <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed" data-i18n="aboutPara1">
+            मैं <strong>अखिलेश यादव (Akhilesh Yadav)</strong>, ग्राम <strong>धमार, आरा मुफस्सिल, भोजपुर (बिहार - 802156)</strong> स्थित अधिकृत <strong>CSC 24×7 — हर सेवा, हर पल (Common Service Center | CSC ID: 271723160010)</strong> का संचालक (VLE) हूँ। हमारा मुख्य उद्देश्य ग्रामीण एवं शहरी नागरिकों को सभी सरकारी, बैंकिंग, शैक्षणिक और डिजिटल सेवाएं एक ही छत के नीचे पूरी पारदर्शिता, सही मार्गदर्शन और तेज़ गति से उपलब्ध कराना है।
+          </p>
+
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="aboutPara2">
+            हमारे केंद्र पर बिहार सरकार की <strong>RTPS सेवाएं (जाति, आय, निवास, OBC/NCL, EWS, आचरण प्रमाण पत्र)</strong>, <strong>बिहार भूमि (रसीद, दाखिल-खारिज, LPC)</strong>, <strong>राशन कार्ड</strong>, <strong>आयुष्मान भारत कार्ड</strong>, <strong>PAN कार्ड</strong>, <strong>VKSU आरा कॉलेज व सरकारी नौकरी के ऑनलाइन फॉर्म</strong>, तथा <strong>AEPS आधार बैंकिंग और PF निकासी</strong> का कार्य पूरी जिम्मेदारी और गोपनीयता के साथ किया जाता है।
+          </p>
+
+          <!-- Key Trust Highlights Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+            <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700">
+              <div class="text-lg font-black text-indigo-600 dark:text-indigo-400">100%</div>
+              <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mt-0.5">अधिकृत CSC केंद्र</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400">Digital India VLE</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700">
+              <div class="text-lg font-black text-emerald-600 dark:text-emerald-400">24+</div>
+              <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mt-0.5">बिहार व केंद्र सेवाएं</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400">All Forms & Banking</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700">
+              <div class="text-lg font-black text-amber-600 dark:text-amber-400">24×7</div>
+              <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mt-0.5">WhatsApp सपोर्ट</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400">घर बैठे बुकिंग सुविधा</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700">
+              <div class="text-lg font-black text-rose-600 dark:text-rose-400">Fast</div>
+              <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mt-0.5">लाइव स्टेटस ट्रैकिंग</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400">तुरंत रसीद व अपडेट</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#booking" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold shadow-xs transition">
+              <span>💬</span>
+              <span>अखिलेश जी से WhatsApp पर जुड़ें</span>
+            </a>
+            <a href="tel:7903863626" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs sm:text-sm font-bold transition">
+              <span>📞</span>
+              <span>7903863626 / 9708650037</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICES & REQUIRED DOCUMENT CHECKLIST -->
+    <section id="services" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">All Digital Seva Services</span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-0.5" data-i18n="secServicesTitle">
+            📋 सेवाएं और ज़रूरी दस्तावेज़ (Services & Document Checklist)
+          </h2>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full sm:w-72">
+          <span class="absolute inset-y-0 left-3 flex items-center text-slate-400 text-sm">🔍</span>
+          <input
+            id="service-search"
+            type="text"
+            oninput="renderServices()"
+            placeholder="Search PAN, Jati, Ayushman, VKSU..."
+            class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs sm:text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+          />
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1">
+        <button onclick="setServiceCategory('ALL')" data-scat="ALL" id="scat-ALL" class="srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-indigo-600 text-white cursor-pointer whitespace-nowrap">
+          All Bihar CSC Services (24)
+        </button>
+        <button onclick="setServiceCategory('RTPS & Bihar Govt')" data-scat="RTPS & Bihar Govt" class="srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 cursor-pointer whitespace-nowrap">
+          🏛️ RTPS & Bihar Cert.
+        </button>
+        <button onclick="setServiceCategory('Identity & Cards')" data-scat="Identity & Cards" class="srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 cursor-pointer whitespace-nowrap">
+          🪪 PAN, Voter, Ayushman
+        </button>
+        <button onclick="setServiceCategory('Land, Pension & Ration')" data-scat="Land, Pension & Ration" class="srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 cursor-pointer whitespace-nowrap">
+          🌾 Land, Ration, Kisan & Pension
+        </button>
+        <button onclick="setServiceCategory('Education & Jobs')" data-scat="Education & Jobs" class="srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 cursor-pointer whitespace-nowrap">
+          🎓 VKSU, Scholarship & Jobs
+        </button>
+        <button onclick="setServiceCategory('Banking, Travel & Print')" data-scat="Banking, Travel & Print" class="srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 cursor-pointer whitespace-nowrap">
+          🏦 Banking, PF, Ticket & Print
+        </button>
+      </div>
+
+      <!-- Services Cards Grid -->
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Dynamically populated -->
+      </div>
+    </section>
+
+    <!-- 5. CHECK APPLICATION STATUS ('सेवा क्या थी' & 'कितने दिन पहले दिया था') -->
+    <section id="tracker" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Live Application Status & Timeline</span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-0.5" data-i18n="secTrackerTitle">
+            🔍 आवेदन का स्टेटस और समय देखें (Check Status)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
+            अपना टोकन नंबर (जैसे <code class="font-mono font-bold text-indigo-600 dark:text-indigo-400">CSC-101</code>) या मोबाइल नंबर डालें — देखें <strong>सेवा क्या थी</strong> और <strong>कितने दिन पहले दिया था</strong>।
+          </p>
+        </div>
+
+        <!-- VLE Admin Toggle -->
+        <button onclick="toggleVleAdmin()" id="vle-admin-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold border border-slate-200 dark:border-slate-700 transition cursor-pointer shrink-0">
+          <span>🔐</span>
+          <span id="vle-admin-label">VLE Admin Update: OFF</span>
+        </button>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="flex flex-col sm:flex-row gap-2.5">
+        <input
+          id="track-input"
+          type="text"
+          onkeydown="if(event.key==='Enter') checkApplicationStatus()"
+          placeholder="Enter Token No. (e.g. CSC-101) or 10-digit Mobile Number..."
+          class="flex-1 px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-semibold focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+        />
+        <button onclick="checkApplicationStatus()" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm shadow-sm transition cursor-pointer">
+          Check Status 🔍
+        </button>
+      </div>
+
+      <!-- Quick Demo Token Chips -->
+      <div class="flex items-center flex-wrap gap-2 text-xs text-slate-500 dark:text-slate-400">
+        <span class="font-semibold">Quick Check:</span>
+        <button onclick="quickFillToken('CSC-101')" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-950 font-mono font-bold text-indigo-700 dark:text-indigo-300 cursor-pointer">CSC-101 (3 दिन पहले)</button>
+        <button onclick="quickFillToken('CSC-102')" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-950 font-mono font-bold text-indigo-700 dark:text-indigo-300 cursor-pointer">CSC-102 (9 दिन पहले)</button>
+        <button onclick="quickFillToken('CSC-103')" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-950 font-mono font-bold text-indigo-700 dark:text-indigo-300 cursor-pointer">CSC-103 (आज)</button>
+        <button onclick="quickFillToken('9876543210')" class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 font-mono font-bold text-emerald-700 dark:text-emerald-300 cursor-pointer">📱 9876543210 (All Services)</button>
+      </div>
+
+      <!-- Status Result Container -->
+      <div id="track-result-box" class="hidden space-y-4"></div>
+
+      <!-- VLE Admin Panel (Hidden until toggled) -->
+      <div id="vle-admin-panel" class="hidden p-4 sm:p-5 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/70 space-y-3">
+        <h3 class="text-sm font-extrabold text-amber-900 dark:text-amber-200">🛠️ VLE Operator Panel — Update Customer Application Status</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+          <input id="admin-token" type="text" placeholder="Token (e.g. CSC-101)" class="px-3 py-2 rounded-xl border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-xs font-mono font-bold" />
+          <select id="admin-status" class="px-3 py-2 rounded-xl border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-xs font-bold">
+            <option value="In Progress">In Progress (प्रक्रिया में)</option>
+            <option value="Ready for Pickup">Ready for Pickup (तैयार है)</option>
+            <option value="Completed">Completed (पूर्ण हो गया)</option>
+          </select>
+          <input id="admin-remarks" type="text" placeholder="Remarks (e.g. RTPS Certificate Printed)" class="px-3 py-2 rounded-xl border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-xs" />
+          <button onclick="updateTokenStatusByAdmin()" class="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-extrabold cursor-pointer">
+            Update & Cloud Sync
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ONLINE UPI PAYMENT & WHATSAPP BOOKING (SIDE-BY-SIDE GRID) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Left: Online UPI Payment & Dynamic QR Code Generator (5 Cols) -->
+      <section id="payment" class="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Instant Digital Payment</span>
+          <h2 class="text-xl font-black text-slate-900 dark:text-white mt-0.5" data-i18n="secPaymentTitle">
+            💳 ऑनलाइन UPI पेमेंट (Scan & Pay)
+          </h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+            फीस चुनें और PhonePe, Google Pay या Paytm से स्कैन करके पेमेंट करें।
+          </p>
+        </div>
+
+        <!-- Preset Fee Chips -->
+        <div class="grid grid-cols-4 gap-2">
+          <button type="button" onclick="setUpiAmount(50)" class="py-2 rounded-xl bg-slate-100 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 text-xs font-extrabold transition cursor-pointer">₹50</button>
+          <button type="button" onclick="setUpiAmount(100)" class="py-2 rounded-xl bg-slate-100 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 text-xs font-extrabold transition cursor-pointer">₹100</button>
+          <button type="button" onclick="setUpiAmount(150)" class="py-2 rounded-xl bg-slate-100 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 text-xs font-extrabold transition cursor-pointer">₹150</button>
+          <button type="button" onclick="setUpiAmount(200)" class="py-2 rounded-xl bg-slate-100 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 text-xs font-extrabold transition cursor-pointer">₹200</button>
+        </div>
+
+        <!-- Custom Amount & UPI ID Row -->
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">Amount (₹)</label>
+            <input id="upi-amount-input" type="number" min="1" value="100" oninput="refreshUpiQr()" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-extrabold focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">VLE UPI ID</label>
+            <input id="vle-upi-id" type="text" value="7903863626@ybl" onchange="saveVleUpiId()" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-mono font-bold focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <!-- Dynamic QR Code Box -->
+        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 flex flex-col items-center text-center space-y-2.5">
+          <div class="bg-white p-3 rounded-2xl shadow-xs border border-slate-200">
+            <img id="upi-qr-img" alt="CSC 24x7 UPI Payment QR Code" class="w-44 h-44 object-contain" />
+          </div>
+          <div class="text-xs font-bold text-slate-700 dark:text-slate-200">
+            Payee: <span class="text-indigo-600 dark:text-indigo-400">Akhilesh Yadav (CSC 24×7)</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <code id="upi-id-display" class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-mono font-bold">7903863626@ybl</code>
+            <button type="button" onclick="copyUpiId()" class="px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 text-xs font-bold cursor-pointer">Copy</button>
+          </div>
+          <a id="upi-deep-link" href="#" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-xs transition">
+            📲 Open UPI App to Pay ₹<span id="upi-btn-amt">100</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Right: One-Click WhatsApp Booking + Document Upload Form (7 Cols) -->
+      <section id="booking" class="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Instant Token & WhatsApp Dispatch</span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-0.5" data-i18n="secBookingTitle">
+            💬 WhatsApp बुकिंग और दस्तावेज़ अपलोड
+          </h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+            विवरण भरें, अपने दस्तावेज़ चुनें, और सीधे <strong>7903863626</strong> पर टोकन के साथ बुकिंग भेजें।
+          </p>
+        </div>
+
+        <form onsubmit="submitWhatsAppBooking(event)" class="space-y-3.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">ग्राहक का नाम (Full Name) *</label>
+              <input id="cust-name" type="text" required placeholder="e.g. Ramesh Kumar" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">मोबाइल नंबर (Mobile No.) *</label>
+              <input id="cust-phone" type="tel" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">सेवा चुनें (Select Service) *</label>
+              <select id="cust-service" onchange="syncServiceFeeToBooking()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-semibold focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                <!-- Populated dynamically from SERVICES_DATA -->
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">गाँव / पता (Village / Address)</label>
+              <input id="cust-village" type="text" placeholder="e.g. Dhamar, Ara Muffasil" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- Payment Mode & UTR -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 dark:text-slate-300 mb-1">भुगतान का तरीका (Payment)</label>
+              <select id="cust-pay-mode" onchange="toggleUtrField()" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold">
+                <option value="Pay at Shop">🏪 Pay at Shop (दुकान पर)</option>
+                <option value="Paid via UPI">✅ Paid via UPI (ऑनलाइन)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 dark:text-slate-300 mb-1">शुल्क राशि (Fee ₹)</label>
+              <input id="cust-pay-amount" type="number" value="50" min="0" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-extrabold" />
+            </div>
+            <div id="utr-field-wrap" class="hidden">
+              <label class="block text-[11px] font-bold text-emerald-700 dark:text-emerald-400 mb-1">12-Digit UPI UTR No. *</label>
+              <input id="cust-utr" type="text" maxlength="16" placeholder="e.g. 434219876543" class="w-full px-3 py-2 rounded-xl border border-emerald-400 bg-white dark:bg-slate-900 text-xs font-mono font-bold" />
+            </div>
+          </div>
+
+          <!-- Interactive Document Upload Slots (4 Documents) -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-extrabold text-slate-700 dark:text-slate-300">📎 दस्तावेज़ चुनें (Optional Document Preview & Checklist)</label>
+              <span id="docs-selected-counter" class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400">0 / 4 Selected</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="doc-upload-slots">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">अतिरिक्त जानकारी (Notes / Remarks)</label>
+            <input id="cust-note" type="text" placeholder="कोई विशेष निर्देश लिखें (Optional)..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+            <span>📲</span>
+            <span>Generate Token & Send on WhatsApp (7903863626)</span>
+          </button>
+        </form>
+      </section>
+    </div>
+
+    <!-- 7. BOOKING & PAYMENT HISTORY SECTION -->
+    <section id="history" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">CSC 24×7 Shop Records</span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-0.5" data-i18n="secHistoryTitle">
+            🧾 बुकिंग और पेमेंट हिस्ट्री (Booking & Payment History)
+          </h2>
+        </div>
+
+        <div class="flex items-center flex-wrap gap-2">
+          <button onclick="syncFromGoogleSheet(true)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition cursor-pointer">
+            <span>🔄</span>
+            <span>Sync Google Sheet</span>
+          </button>
+          <button onclick="exportHistoryCsv()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold border border-slate-200 dark:border-slate-700 transition cursor-pointer">
+            <span>📥</span>
+            <span>Export CSV</span>
+          </button>
+          <button onclick="clearBookingHistory()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 text-xs font-bold border border-rose-200 dark:border-rose-800 transition cursor-pointer">
+            <span>🗑️</span>
+            <span>Clear</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+        <div class="sm:col-span-7 relative">
+          <span class="absolute inset-y-0 left-3.5 flex items-center text-slate-400 text-sm">🔍</span>
+          <input
+            id="hist-search"
+            type="text"
+            oninput="renderBookingHistory()"
+            placeholder="Search by Token, Customer Name, Mobile, Service, or UTR..."
+            class="w-full pl-9 pr-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs sm:text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+          />
+        </div>
+        <div class="sm:col-span-3">
+          <select id="hist-status-filter" onchange="renderBookingHistory()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs sm:text-sm font-bold focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+            <option value="ALL">All Payment Modes</option>
+            <option value="Paid via UPI">✅ Paid via UPI</option>
+            <option value="Pay at Shop">🏪 Pay at Shop</option>
+          </select>
+        </div>
+        <div class="sm:col-span-2 text-right text-xs font-bold text-slate-500 dark:text-slate-400">
+          Records: <span id="hist-total-count" class="text-indigo-600 dark:text-indigo-400 font-extrabold">0</span>
+        </div>
+      </div>
+
+      <div id="history-list" class="space-y-3"></div>
+    </section>
+
+    <!-- 8. GOOGLE MAP LOCATION & SHOP CONTACT SECTION -->
+    <section id="location" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 text-xs font-extrabold">
+            <span>📍</span>
+            <span>Visit Our Center</span>
+          </span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white leading-snug">
+            हमारा पता और गूगल मैप लोकेशन (Dhamar, Ara, Bhojpur)
+          </h2>
+          <div class="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+            <p><strong>Center Name:</strong> CSC 24×7 — Har Seva, Har Pal (Digital Seva Kendra)</p>
+            <p><strong>VLE Name:</strong> Akhilesh Yadav (CSC ID: <code class="font-mono font-bold text-indigo-600 dark:text-indigo-400">271723160010</code>)</p>
+            <p><strong>Full Address:</strong> Dhamar, Ara Muffasil, Bhojpur, Bihar - 802156</p>
+            <p><strong>Mobile / WhatsApp:</strong> <a href="tel:7903863626" class="text-indigo-600 dark:text-indigo-400 font-bold underline">7903863626</a> / <a href="tel:9708650037" class="text-indigo-600 dark:text-indigo-400 font-bold underline">9708650037</a></p>
+            <p><strong>Shop Timing:</strong> 8:00 AM – 8:00 PM (Daily)</p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a href="https://www.google.com/maps/search/?api=1&query=Dhamar+Ara+Muffasil+Bhojpur+Bihar+802156" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-xs transition">
+              <span>🗺️</span>
+              <span>Open in Google Maps ↗</span>
+            </a>
+            <a href="tel:7903863626" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs sm:text-sm font-bold transition">
+              <span>📞</span>
+              <span>Call Shop Now</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="w-full h-72 sm:h-80 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-xs bg-slate-100 dark:bg-slate-800">
+            <iframe
+              title="CSC 24x7 Dhamar Ara Muffasil Bhojpur Location Map"
+              src="https://maps.google.com/maps?q=Dhamar,%20Ara%20Muffasil,%20Bhojpur,%20Bihar%20802156&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. OFFICIAL FOOTER -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 py-8 px-3 sm:px-6 mt-10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div id="footer-logo-slot" class="w-11 h-11 rounded-xl overflow-hidden shrink-0 ring-1 ring-white/20">
+          <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <rect width="120" height="120" fill="#1e3a8a" />
+            <polygon points="60,20 38,62 50,62 60,42 70,62 82,62" fill="#f97316" />
+            <path d="M34 66 L52 78 L68 66 L86 94 L73 94 L64 78 L56 78 L47 94 L34 94 Z" fill="#ffffff" />
+          </svg>
+        </div>
+        <div>
+          <div class="text-sm font-black text-white">CSC 24×7 — HAR SEVA, HAR PAL</div>
+          <div class="text-xs text-slate-400">VLE: Akhilesh Yadav • CSC ID: 271723160010 • Dhamar, Ara Muffasil, Bhojpur, Bihar - 802156</div>
+        </div>
+      </div>
+      <div class="text-xs text-slate-400 text-center sm:text-right">
+        <div>Helpline: <a href="tel:7903863626" class="text-white font-bold">7903863626</a> / <a href="tel:9708650037" class="text-white font-bold">9708650037</a></div>
+        <div class="mt-0.5">© 2026 CSC 24×7 Digital Seva Kendra. Authorized Common Service Center.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL A: GOOGLE SHEETS LIVE CLOUD SYNC SETUP -->
+  <div id="cloud-sync-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full p-5 shadow-2xl space-y-4 my-auto">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">☁️ Google Sheets Live Cloud Sync Setup</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Sync bookings & live token statuses across your shop and customers' phones</p>
+        </div>
+        <button onclick="closeCloudSyncModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white text-lg cursor-pointer">✕</button>
+      </div>
+
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Google Apps Script Web App URL</label>
+          <input id="google-sheet-url-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-mono focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+        </div>
+
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
+          <div class="font-extrabold text-slate-900 dark:text-white">📋 4-Step Setup:</div>
+          <p>1. Google Drive me ek nayi <strong>Google Sheet</strong> banayein (Sheet tab ka naam <code>Bookings</code> rakhein).</p>
+          <p>2. Upar menu me <strong>Extensions → Apps Script</strong> kholkar niche diya code paste karein.</p>
+          <p>3. <strong>Deploy → New deployment → Web app</strong> (Execute as: <em>Me</em>, Who has access: <em>Anyone</em>) select karein.</p>
+          <p>4. Mila hua <code>/exec</code> URL upar box me paste karke <strong>Save & Sync</strong> dabayein.</p>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xs font-bold text-slate-700 dark:text-slate-300">Google Apps Script (`Code.gs`)</span>
+            <button type="button" onclick="copyAppsScriptCode()" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">📋 Copy Script</button>
+          </div>
+          <pre id="apps-script-code" class="p-3 rounded-xl bg-slate-950 text-emerald-300 text-[11px] font-mono overflow-x-auto max-h-40 border border-slate-800">function doGet(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("Bookings");
+  if (!sheet) return ContentService.createTextOutput(JSON.stringify({records:[]})).setMimeType(ContentService.MimeType.JSON);
+  var rows = sheet.getDataRange().getValues();
+  var headers = rows[0] || [];
+  var records = [];
+  for (var i = 1; i &lt; rows.length; i++) {
+    var obj = {};
+    for (var j = 0; j &lt; headers.length; j++) obj[headers[j]] = rows[i][j];
+    records.push(obj);
+  }
+  return ContentService.createTextOutput(JSON.stringify({records: records})).setMimeType(ContentService.MimeType.JSON);
+}
+
+function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("Bookings") || SpreadsheetApp.getActiveSpreadsheet().insertSheet("Bookings");
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["Token","Date","Name","Phone","Service","PaymentMode","Amount","UTR","Documents","Status","Remarks"]);
+  }
+  var d = JSON.parse(e.postData.contents);
+  var rows = sheet.getDataRange().getValues();
+  for (var i = 1; i &lt; rows.length; i++) {
+    if (String(rows[i][0]) === String(d.Token)) {
+      if (d.Status) sheet.getRange(i + 1, 10).setValue(d.Status);
+      if (d.Remarks !== undefined) sheet.getRange(i + 1, 11).setValue(d.Remarks);
+      return ContentService.createTextOutput(JSON.stringify({ok:true})).setMimeType(ContentService.MimeType.JSON);
+    }
+  }
+  sheet.appendRow([d.Token, d.Date, d.Name, d.Phone, d.Service, d.PaymentMode, d.Amount, d.UTR, d.Documents, d.Status || "In Progress", d.Remarks || ""]);
+  return ContentService.createTextOutput(JSON.stringify({ok:true})).setMimeType(ContentService.MimeType.JSON);
+}</pre>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-end gap-2">
+        <button onclick="closeCloudSyncModal()" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 cursor-pointer">Close</button>
+        <button onclick="saveGoogleSheetUrl()" class="px-5 py-2 rounded-xl text-xs font-extrabold bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer">Save & Sync</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL B: CUSTOM PNG LOGO UPLOADER -->
+  <div id="logo-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-5 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
+        <h3 class="text-base font-extrabold text-slate-900 dark:text-white">🖼️ Upload Custom CSC 24×7 Logo</h3>
+        <button onclick="closeLogoCustomizerModal()" class="p-1 text-slate-400 hover:text-slate-700 dark:hover:text-white cursor-pointer">✕</button>
+      </div>
+      <p class="text-xs text-slate-600 dark:text-slate-300">
+        Apne download kiye hue <strong>CSC 24×7</strong> PNG/JPG logo ko select karke Navbar, Hero Card aur Footer me lagayein:
+      </p>
+      <input type="file" accept="image/*" onchange="handleCustomLogoUpload(event)" class="w-full text-xs file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-indigo-600 file:text-white hover:file:bg-indigo-700 cursor-pointer" />
+      <div class="flex justify-between pt-2 border-t border-slate-200 dark:border-slate-800">
+        <button onclick="resetCustomLogo()" class="px-3 py-2 rounded-xl bg-rose-50 text-rose-700 text-xs font-bold cursor-pointer">Restore Default SVG</button>
+        <button onclick="closeLogoCustomizerModal()" class="px-4 py-2 rounded-xl bg-slate-900 dark:bg-indigo-600 text-white text-xs font-bold cursor-pointer">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <script>
+    // Storage Keys
+    const KEY_TOKENS = "csc247_tokens_v2";
+    const KEY_HISTORY = "csc247_history_v2";
+    const KEY_SHEET_URL = "csc247_sheet_url_v2";
+    const KEY_UPI_ID = "csc247_vle_upi_v2";
+    const KEY_CUSTOM_LOGO = "csc247_custom_logo_v2";
+    const KEY_VLE_PHOTO = "csc247_vle_photo_v2";
+
+    // Complete Bihar CSC & Digital Seva Kendra Services & Required Documents
+    const SERVICES_DATA = [
+      // 1. RTPS & Bihar Govt Certificates
+      {
+        id: "rtps-jati-aay-niwas",
+        cat: "RTPS & Bihar Govt",
+        icon: "📜",
+        title: "RTPS जाति / आय / निवास प्रमाण पत्र (Caste, Income, Residence)",
+        fee: 50,
+        time: "7–10 Working Days (RO Level)",
+        docs: [
+          "आधार कार्ड (Aadhaar Card — Front & Back)",
+          "पासपोर्ट साइज फोटो (Passport Photo with Self Sign)",
+          "स्व-घोषणा पत्र (Self-Declaration Form)",
+          "राशन कार्ड / वोटर ID / जमीन की रसीद (जाति हेतु)"
+        ]
+      },
+      {
+        id: "rtps-obc-ncl",
+        cat: "RTPS & Bihar Govt",
+        icon: "🏛️",
+        title: "OBC / EBC नॉन-क्रीमी लेयर प्रमाण पत्र (NCL Bihar & Central)",
+        fee: 80,
+        time: "10–15 Working Days",
+        docs: [
+          "हाल का जाति, आय और निवास प्रमाण पत्र (Recent RTPS Certificates)",
+          "आधार कार्ड (Aadhaar Card)",
+          "पासपोर्ट साइज फोटो (Passport Photo)",
+          "सिंचित / असिंचित जमीन का विवरण (Form-XI)"
+        ]
+      },
+      {
+        id: "rtps-ews",
+        cat: "RTPS & Bihar Govt",
+        icon: "📑",
+        title: "EWS प्रमाण पत्र (10% आर्थिक रूप से कमजोर वर्ग)",
+        fee: 80,
+        time: "10–15 Working Days",
+        docs: [
+          "निवास और आय प्रमाण पत्र (Residence & Income Certificate)",
+          "आधार कार्ड (Aadhaar Card)",
+          "पासपोर्ट साइज फोटो व हस्ताक्षर",
+          "जमीन / संपत्ति स्व-घोषणा पत्र"
+        ]
+      },
+      {
+        id: "rtps-character",
+        cat: "RTPS & Bihar Govt",
+        icon: "🛡️",
+        title: "आचरण / चरित्र प्रमाण पत्र (Police Character Certificate Bihar)",
+        fee: 100,
+        time: "14–21 Days (SP Office Police Verification)",
+        docs: [
+          "आधार कार्ड (Aadhaar Card)",
+          "निवास प्रमाण पत्र (Residence Certificate)",
+          "पासपोर्ट साइज फोटो (Recent Photo)",
+          "चालू मोबाइल नंबर व ईमेल ID"
+        ]
+      },
+      {
+        id: "birth-death-cert",
+        cat: "RTPS & Bihar Govt",
+        icon: "👶",
+        title: "जन्म एवं मृत्यु प्रमाण पत्र (Birth & Death Certificate Online)",
+        fee: 100,
+        time: "7–15 Working Days",
+        docs: [
+          "माता-पिता का आधार कार्ड (Parents' Aadhaar Card)",
+          "अस्पताल डिस्चार्ज स्लिप / आंगनवाड़ी या मुखिया/वार्ड प्रमाण",
+          "राशन कार्ड या वोटर ID (यदि उपलब्ध हो)",
+          "विलंब (Late) होने पर शपथ पत्र (Affidavit)"
+        ]
+      },
+
+      // 2. Identity & Cards
+      {
+        id: "pan-card",
+        cat: "Identity & Cards",
+        icon: "🪪",
+        title: "PAN Card — नया आवेदन व सुधार (NSDL / UTI Instant)",
+        fee: 150,
+        time: "e-PAN: 2–3 Days | Physical Card: 12 Days",
+        docs: [
+          "आधार कार्ड (जन्मतिथि और मोबाइल नंबर लिंक)",
+          "2 पासपोर्ट साइज फोटो (2 Passport Photos)",
+          "सादे कागज पर हस्ताक्षर (Signature)",
+          "सुधार हेतु पुराना PAN कार्ड कॉपी (For Correction)"
+        ]
+      },
+      {
+        id: "ayushman-card",
+        cat: "Identity & Cards",
+        icon: "🏥",
+        title: "आयुष्मान भारत गोल्डन कार्ड (₹5 लाख मुफ्त इलाज कार्ड)",
+        fee: 50,
+        time: "Same Day / 24 Hours (e-KYC)",
+        docs: [
+          "आधार कार्ड (Aadhaar Card)",
+          "बिहार राशन कार्ड (Bihar Ration Card / PMJAY Letter)",
+          "चालू मोबाइल नंबर (OTP या फिंगरप्रिंट KYC हेतु)"
+        ]
+      },
+      {
+        id: "voter-id",
+        cat: "Identity & Cards",
+        icon: "🗳️",
+        title: "वोटर ID कार्ड — नया, सुधार व PVC प्रिंट (NVSP / Voter Portal)",
+        fee: 60,
+        time: "15–25 Days (PVC Print Same Day)",
+        docs: [
+          "आधार कार्ड (Aadhaar Card)",
+          "जन्मतिथि प्रमाण (10th Marksheet / Birth Cert)",
+          "पासपोर्ट साइज रंगीन फोटो",
+          "परिवार के किसी सदस्य का EPIC नंबर (Address Proof)"
+        ]
+      },
+      {
+        id: "eshram-labour",
+        cat: "Identity & Cards",
+        icon: "👷",
+        title: "ई-श्रम कार्ड एवं बिहार लेबर कार्ड (BOCW Labour Registration)",
+        fee: 60,
+        time: "Instant e-Shram | Labour Card: 15 Days",
+        docs: [
+          "आधार कार्ड (मोबाइल नंबर लिंक होना ज़रूरी)",
+          "बैंक पासबुक (Bank Passbook with IFSC)",
+          "पासपोर्ट साइज फोटो व नॉमिनी विवरण",
+          "90 दिन कार्य स्व-घोषणा (बिहार लेबर कार्ड हेतु)"
+        ]
+      },
+      {
+        id: "udyam-fssai",
+        cat: "Identity & Cards",
+        icon: "🏪",
+        title: "उद्यम (MSME) रजिस्ट्रेशन एवं FSSAI फूड लाइसेंस",
+        fee: 150,
+        time: "Udyam: Same Day | FSSAI: 7–15 Days",
+        docs: [
+          "आधार कार्ड व PAN कार्ड (Aadhaar & PAN)",
+          "बैंक पासबुक / कैंसिल चेक",
+          "दुकान का नाम, पता व फोटो (FSSAI हेतु)",
+          "चालू मोबाइल नंबर व ईमेल ID"
+        ]
+      },
+
+      // 3. Land, Pension & Ration (Bihar Specific)
+      {
+        id: "bihar-bhumi-rasid",
+        cat: "Land, Pension & Ration",
+        icon: "🌾",
+        title: "बिहार भूमि — जमीन की रसीद, दाखिल-खारिज (Mutation) व LPC",
+        fee: 80,
+        time: "रसीद: तुरंत | Mutation/LPC: 21–35 Days",
+        docs: [
+          "खाता, खेसरा, मौजा व जमाबंदी नंबर (Jamabandi Details)",
+          "रजिस्ट्री केवाला की PDF कॉपी (दाखिल-खारिज हेतु)",
+          "आवेदक का आधार कार्ड व मोबाइल नंबर",
+          "पुरानी लगान रसीद (Old Land Receipt)"
+        ]
+      },
+      {
+        id: "bihar-ration-card",
+        cat: "Land, Pension & Ration",
+        icon: "🍚",
+        title: "बिहार राशन कार्ड — नया आवेदन, नाम जोड़ना/हटाना (e-PDS)",
+        fee: 100,
+        time: "15–30 Working Days (SDO Office)",
+        docs: [
+          "सभी परिवार सदस्यों का आधार कार्ड (All Members Aadhaar)",
+          "मुखिया (महिला) की बैंक पासबुक व निवास प्रमाण पत्र",
+          "आय और जाति प्रमाण पत्र (Income & Caste Certificate)",
+          "पूरे परिवार की एक साथ ग्रुप फोटो (Family Group Photo)"
+        ]
+      },
+      {
+        id: "pm-kisan-dbt",
+        cat: "Land, Pension & Ration",
+        icon: "🚜",
+        title: "PM किसान सम्मान निधि (e-KYC, नया आवेदन) व बिहार कृषि DBT",
+        fee: 50,
+        time: "e-KYC: Instant | New Reg: 15–30 Days",
+        docs: [
+          "आधार कार्ड (Aadhaar Card)",
+          "जमीन की अद्यतन लगान रसीद / LPC (नाम पर जमीन)",
+          "आधार सीडेड बैंक पासबुक (NPCI Link Bank Account)",
+          "चालू मोबाइल नंबर"
+        ]
+      },
+      {
+        id: "bihar-pension-kyc",
+        cat: "Land, Pension & Ration",
+        icon: "👴",
+        title: "वृद्धा / विधवा / दिव्यांग पेंशन (e-Labharthi जीवन प्रमाण KYC)",
+        fee: 50,
+        time: "KYC: Instant (Biometric / Face)",
+        docs: [
+          "आधार कार्ड (Aadhaar Card)",
+          "लाभार्थी ID / बैंक पासबुक (Beneficiary / Account No.)",
+          "वोटर ID कार्ड (60+ उम्र सत्यापन हेतु)",
+          "लाभार्थी की स्वयं उपस्थिति (फिंगरप्रिंट KYC हेतु)"
+        ]
+      },
+
+      // 4. Education & Jobs
+      {
+        id: "vksu-college-form",
+        cat: "Education & Jobs",
+        icon: "🎓",
+        title: "VKSU Ara कॉलेज एडमिशन, परीक्षा फॉर्म व एडमिट कार्ड",
+        fee: 100,
+        time: "Instant Receipt & Printout",
+        docs: [
+          "VKSU रजिस्ट्रेशन नंबर / रोल नंबर",
+          "10वीं एवं 12वीं की मार्कशीट (Marksheets)",
+          "पासपोर्ट साइज फोटो व हस्ताक्षर",
+          "जाति / आय प्रमाण पत्र व मोबाइल नंबर"
+        ]
+      },
+      {
+        id: "pms-scholarship",
+        cat: "Education & Jobs",
+        icon: "📚",
+        title: "बिहार पोस्ट मैट्रिक स्कॉलरशिप (PMS BC/EBC/SC/ST) व NSP",
+        fee: 100,
+        time: "Instant Online Receipt",
+        docs: [
+          "आधार कार्ड व बैंक पासबुक (Student Name)",
+          "हाल का जाति, आय और निवास प्रमाण पत्र",
+          "कॉलेज बोनाफाइड सर्टिफिकेट व फीस रसीद (Bonafide & Fee Receipt)",
+          "पिछली कक्षा की मार्कशीट, फोटो व हस्ताक्षर"
+        ]
+      },
+      {
+        id: "sarkari-naukri-form",
+        cat: "Education & Jobs",
+        icon: "🇮🇳",
+        title: "सरकारी नौकरी ऑनलाइन फॉर्म (BPSC, BSSC, Police, SSC, Railway)",
+        fee: 100,
+        time: "Instant Application Printout",
+        docs: [
+          "10वीं / 12वीं / स्नातक मार्कशीट एवं सर्टिफिकेट",
+          "आधार कार्ड व फोटो पहचान पत्र",
+          "ताजा पासपोर्ट फोटो (सफेद बैकग्राउंड) व हिंदी/अंग्रेजी हस्ताक्षर",
+          "जाति / NCL / EWS प्रमाण पत्र, ईमेल ID व मोबाइल नंबर"
+        ]
+      },
+      {
+        id: "bihar-board-service",
+        cat: "Education & Jobs",
+        icon: "🏫",
+        title: "बिहार बोर्ड (BSEB) मैट्रिक/इंटर रजिस्ट्रेशन, डमी कार्ड व रिजल्ट",
+        fee: 50,
+        time: "Instant Printout",
+        docs: [
+          "स्कूल/कॉलेज कोड व रजिस्ट्रेशन नंबर",
+          "आधार कार्ड व जन्मतिथि विवरण",
+          "पासपोर्ट फोटो व हस्ताक्षर (सुधार हेतु)"
+        ]
+      },
+
+      // 5. Banking, Travel & Print
+      {
+        id: "aeps-money-transfer",
+        cat: "Banking, Travel & Print",
+        icon: "🏦",
+        title: "AEPS आधार निकासी, मिनी स्टेटमेंट, मनी ट्रांसफर व खाता खोलना",
+        fee: 20,
+        time: "Instant Cash / Transfer",
+        docs: [
+          "आधार नंबर (फिंगरप्रिंट से निकासी हेतु)",
+          "बैंक का नाम (Bank Name)",
+          "मनी ट्रांसफर हेतु खाता संख्या व IFSC कोड"
+        ]
+      },
+      {
+        id: "epfo-pf-withdrawal",
+        cat: "Banking, Travel & Print",
+        icon: "💼",
+        title: "EPFO / PF पैसा निकासी, UAN एक्टिवेशन एवं बैंक/PAN KYC",
+        fee: 150,
+        time: "3–7 Working Days (PF Credit)",
+        docs: [
+          "UAN नंबर और पासवर्ड",
+          "आधार लिंक मोबाइल नंबर (OTP हेतु)",
+          "बैंक पासबुक या कैंसिल चेक की साफ फोटो",
+          "PAN कार्ड (50,000+ निकासी पर फॉर्म 15G हेतु)"
+        ]
+      },
+      {
+        id: "passport-seva",
+        cat: "Banking, Travel & Print",
+        icon: "🛂",
+        title: "पासपोर्ट सेवा (नया / रिन्यूअल आवेदन व अपॉइंटमेंट बुकिंग)",
+        fee: 200,
+        time: "Instant PSK Appointment",
+        docs: [
+          "आधार कार्ड (Aadhaar Card)",
+          "PAN कार्ड या वोटर ID कार्ड",
+          "10वीं का प्रमाण पत्र (ECNR श्रेणी हेतु)",
+          "पुराना पासपोर्ट (Renewal के मामले में)"
+        ]
+      },
+      {
+        id: "irctc-flight-ticket",
+        cat: "Banking, Travel & Print",
+        icon: "🚆",
+        title: "IRCTC रेल टिकट (तत्काल / कन्फर्म), फ्लाइट एवं बस बुकिंग",
+        fee: 40,
+        time: "Instant Confirmed Ticket",
+        docs: [
+          "यात्री का पूरा नाम, उम्र और लिंग (Passenger Details)",
+          "यात्रा की तारीख व स्टेशन (From – To)",
+          "मोबाइल नंबर (SMS टिकट हेतु)"
+        ]
+      },
+      {
+        id: "electricity-vehicle-bill",
+        cat: "Banking, Travel & Print",
+        icon: "⚡",
+        title: "बिजली बिल (SBPDCL/NBPDCL), मोबाइल रिचार्ज व वाहन चालान/बीमा",
+        fee: 20,
+        time: "Instant Receipt",
+        docs: [
+          "उपभोक्ता संख्या (CA Number — बिजली बिल हेतु)",
+          "गाड़ी का रजिस्ट्रेशन नंबर / RC (बीमा व चालान हेतु)",
+          "मोबाइल नंबर"
+        ]
+      },
+      {
+        id: "pvc-lamination-print",
+        cat: "Banking, Travel & Print",
+        icon: "🖨️",
+        title: "PVC स्मार्ट कार्ड प्रिंट, कलर फोटो, लेमिनेशन व डॉक्यूमेंट स्कैन",
+        fee: 30,
+        time: "5–10 Minutes (Hand-to-Hand)",
+        docs: [
+          "आधार / आयुष्मान / वोटर / PAN PDF फाइल",
+          "पासपोर्ट फोटो हेतु मोबाइल फोटो या पुरानी फोटो",
+          "लेमिनेशन या फोटोस्टेट हेतु मूल दस्तावेज़"
+        ]
+      }
+    ];
+
+    // Preloaded Realistic Demo Tokens (Showing 'सेवा क्या थी' & 'कितने दिन पहले दिया था')
+    const DEFAULT_TOKENS = [
+      {
+        token: "CSC-101",
+        name: "Ramesh Kumar",
+        phone: "9876543210",
+        service: "RTPS Jati / Aay / Niwas Certificate",
+        category: "RTPS & Govt ID",
+        expectedDays: "7–10 Working Days",
+        submittedAt: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(),
+        submittedLabel: "05 Dec 2026, 11:20 AM",
+        payMode: "Paid via UPI",
+        amount: 50,
+        utr: "434219876543",
+        status: "Ready for Pickup",
+        remarks: "RTPS Certificate approved & printed at Dhamar shop",
+        updated: "Today, 09:15 AM"
+      },
+      {
+        token: "CSC-102",
+        name: "Ramesh Kumar",
+        phone: "9876543210",
+        service: "Ayushman Bharat Golden Card",
+        category: "RTPS & Govt ID",
+        expectedDays: "Same Day / 24 Hours",
+        submittedAt: new Date(Date.now() - 9 * 24 * 60 * 60 * 1000).toISOString(),
+        submittedLabel: "29 Nov 2026, 04:10 PM",
+        payMode: "Pay at Shop",
+        amount: 50,
+        utr: "",
+        status: "Completed",
+        remarks: "PVC Ayushman Card handed over to customer",
+        updated: "30 Nov 2026"
+      },
+      {
+        token: "CSC-103",
+        name: "Amit Singh",
+        phone: "9988776655",
+        service: "PAN Card (नया / सुधार)",
+        category: "RTPS & Govt ID",
+        expectedDays: "e-PAN: 2–3 Days | Card: 12 Days",
+        submittedAt: new Date(Date.now() - 3 * 60 * 60 * 1000).toISOString(),
+        submittedLabel: "08 Dec 2026, 07:30 AM",
+        payMode: "Paid via UPI",
+        amount: 150,
+        utr: "434512009871",
+        status: "In Progress",
+        remarks: "NSDL acknowledgement generated, under verification",
+        updated: "Today, 08:45 AM"
+      }
+    ];
+
+    const DEFAULT_HISTORY = [
+      {
+        id: "hist-101",
+        token: "CSC-101",
+        timestamp: "05 Dec 2026, 11:20 AM",
+        submittedAt: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(),
+        name: "Ramesh Kumar",
+        phone: "9876543210",
+        village: "Dhamar, Ara",
+        service: "RTPS Jati / Aay / Niwas Certificate",
+        payMode: "Paid via UPI",
+        amount: 50,
+        utr: "434219876543",
+        docsCount: 2
+      },
+      {
+        id: "hist-103",
+        token: "CSC-103",
+        timestamp: "08 Dec 2026, 07:30 AM",
+        submittedAt: new Date(Date.now() - 3 * 60 * 60 * 1000).toISOString(),
+        name: "Amit Singh",
+        phone: "9988776655",
+        village: "Ara Muffasil",
+        service: "PAN Card (नया / सुधार)",
+        payMode: "Paid via UPI",
+        amount: 150,
+        utr: "434512009871",
+        docsCount: 3
+      }
+    ];
+
+    const CALENDAR_EVENTS = {
+      "2026-12-10": "🎓 VKSU UG Sem-VII & BCA Exam Form Last Date",
+      "2026-12-25": "🎄 Christmas (Bank Holiday — Shop Open 8 AM–8 PM)",
+      "2026-12-28": "📢 BPSC TRE 4.0 Teacher Recruitment Online Form Last Date",
+      "2027-01-01": "🎉 New Year 2027 — CSC 24×7 Open"
+    };
+
+    const DOC_SLOT_DEFS = [
+      { key: "aadhaar", label: "Aadhaar Card", icon: "🪪" },
+      { key: "photo", label: "Passport Photo", icon: "🤳" },
+      { key: "sign", label: "Signature", icon: "✍️" },
+      { key: "other", label: "Old Cert / Marksheet", icon: "📄" }
+    ];
+
+    let tokensList = [];
+    let bookingHistory = [];
+    let selectedServiceCat = "ALL";
+    let attachedDocs = { aadhaar: null, photo: null, sign: null, other: null };
+    let currentLang = "hi";
+    let vleAdminOpen = false;
+    let calViewYear = 2026;
+    let calViewMonth = 11; // December (0-indexed)
+
+    // Initialize Page
+    function init() {
+      try {
+        const savedTokens = JSON.parse(localStorage.getItem(KEY_TOKENS));
+        tokensList = Array.isArray(savedTokens) && savedTokens.length ? savedTokens : [...DEFAULT_TOKENS];
+      } catch { tokensList = [...DEFAULT_TOKENS]; }
+
+      try {
+        const savedHist = JSON.parse(localStorage.getItem(KEY_HISTORY));
+        bookingHistory = Array.isArray(savedHist) && savedHist.length ? savedHist : [...DEFAULT_HISTORY];
+      } catch { bookingHistory = [...DEFAULT_HISTORY]; }
+
+      const savedUpi = localStorage.getItem(KEY_UPI_ID);
+      if (savedUpi) document.getElementById("vle-upi-id").value = savedUpi;
+
+      const savedLogo = localStorage.getItem(KEY_CUSTOM_LOGO);
+      if (savedLogo) applyCustomLogoToSlots(savedLogo);
+
+      const savedVlePhoto = localStorage.getItem(KEY_VLE_PHOTO);
+      if (savedVlePhoto) {
+        const photoEl = document.getElementById("vle-profile-photo");
+        const resetBtn = document.getElementById("reset-vle-photo-btn");
+        if (photoEl) photoEl.src = savedVlePhoto;
+        if (resetBtn) resetBtn.classList.remove("hidden");
+      }
+
+      updateCloudBadge();
+      startIstClock();
+      renderCalendar();
+      populateBookingServiceDropdown();
+      renderServices();
+      renderDocUploadSlots();
+      refreshUpiQr();
+      renderBookingHistory();
+    }
+
+    function populateBookingServiceDropdown() {
+      const sel = document.getElementById("cust-service");
+      if (!sel) return;
+      sel.innerHTML = SERVICES_DATA.map(s =>
+        `<option value="${s.title}">${s.title} (₹${s.fee})</option>`
+      ).join("");
+      syncServiceFeeToBooking();
+    }
+
+    // 1. Live IST Clock & Monthly Calendar
+    function startIstClock() {
+      const tick = () => {
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString("en-IN", {
+          timeZone: "Asia/Kolkata",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: true
+        });
+        const dateStr = now.toLocaleDateString("en-IN", {
+          timeZone: "Asia/Kolkata",
+          weekday: "short",
+          day: "2-digit",
+          month: "short",
+          year: "numeric"
+        });
+        document.getElementById("live-ist-clock").textContent = `${timeStr} IST`;
+        document.getElementById("live-ist-date").textContent = dateStr;
+      };
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    function toggleCalendarDrawer() {
+      document.getElementById("calendar-drawer").classList.toggle("hidden");
+    }
+
+    function changeCalendarMonth(delta) {
+      calViewMonth += delta;
+      if (calViewMonth < 0) { calViewMonth = 11; calViewYear--; }
+      if (calViewMonth > 11) { calViewMonth = 0; calViewYear++; }
+      renderCalendar();
+    }
+
+    function formatDateKey(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function renderCalendar() {
+      const monthNames = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+      document.getElementById("cal-month-title").textContent = `${monthNames[calViewMonth]} ${calViewYear}`;
+
+      const grid = document.getElementById("cal-days-grid");
+      grid.innerHTML = "";
+
+      const firstDay = new Date(calViewYear, calViewMonth, 1).getDay();
+      const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+      const todayKey = formatDateKey(new Date());
+
+      for (let i = 0; i < firstDay; i++) {
+        grid.innerHTML += `<div></div>`;
+      }
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const dateObj = new Date(calViewYear, calViewMonth, d);
+        const key = formatDateKey(dateObj);
+        const isToday = key === todayKey;
+        const eventText = CALENDAR_EVENTS[key];
+        const isSun = dateObj.getDay() === 0;
+
+        let cls = "py-2 rounded-lg font-bold cursor-pointer transition ";
+        if (isToday) cls += "bg-indigo-600 text-white shadow-xs ";
+        else if (eventText) cls += "bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300 border border-amber-300 dark:border-amber-700 ";
+        else if (isSun) cls += "text-rose-600 hover:bg-slate-200 dark:hover:bg-slate-700 ";
+        else cls += "hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 ";
+
+        const btn = document.createElement("button");
+        btn.className = cls;
+        btn.textContent = d;
+        btn.onclick = () => {
+          document.getElementById("cal-selected-info").innerHTML = eventText
+            ? `<strong>${key}:</strong> ${eventText}`
+            : `<strong>${key}:</strong> CSC 24×7 Center Open (8:00 AM – 8:00 PM) • Online Booking 24×7`;
+        };
+        grid.appendChild(btn);
+      }
+    }
+
+    // 2. Services & Document Checklist
+    function setServiceCategory(cat) {
+      selectedServiceCat = cat;
+      document.querySelectorAll(".srv-cat-btn").forEach(btn => {
+        if (btn.dataset.scat === cat) {
+          btn.className = "srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-indigo-600 text-white cursor-pointer whitespace-nowrap";
+        } else {
+          btn.className = "srv-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 cursor-pointer whitespace-nowrap";
+        }
+      });
+      renderServices();
+    }
+
+    function renderServices() {
+      const q = (document.getElementById("service-search").value || "").trim().toLowerCase();
+      const grid = document.getElementById("services-grid");
+      const allBtn = document.getElementById("scat-ALL");
+      if (allBtn) allBtn.textContent = `All Bihar CSC Services (${SERVICES_DATA.length})`;
+
+      const list = SERVICES_DATA.filter(s => {
+        const matchCat = selectedServiceCat === "ALL" || s.cat === selectedServiceCat;
+        const matchQ = !q ||
+          s.title.toLowerCase().includes(q) ||
+          s.cat.toLowerCase().includes(q) ||
+          s.docs.some(d => d.toLowerCase().includes(q));
+        return matchCat && matchQ;
+      });
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center space-y-1">
+            <div class="text-2xl">🔍</div>
+            <div class="text-sm font-extrabold text-slate-800 dark:text-white">कोई मिलती-जुलती सेवा नहीं मिली</div>
+            <p class="text-xs text-slate-500">कृपया दूसरा नाम लिखें (जैसे RTPS, PAN, Ration, Bhumi, Pension, VKSU)</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list.map(s => `
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-2xs hover:border-indigo-400 dark:hover:border-indigo-600 transition flex flex-col justify-between space-y-3">
+          <div class="space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/70 flex items-center justify-center text-xl shrink-0">
+                ${s.icon}
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold border border-emerald-200 dark:border-emerald-800 shrink-0">
+                ₹${s.fee}
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400">${s.cat}</div>
+              <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white leading-snug">${s.title}</h3>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">⏱️ ${s.time}</div>
+            </div>
+
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800">
+              <div class="text-[11px] font-extrabold text-slate-500 dark:text-slate-400 uppercase mb-1.5">ज़रूरी दस्तावेज़ (Bihar Checklist):</div>
+              <ul class="space-y-1 text-xs text-slate-700 dark:text-slate-300">
+                ${s.docs.map(d => `<li class="flex items-start gap-1.5"><span class="text-emerald-600 font-bold">✓</span><span>${d}</span></li>`).join("")}
+              </ul>
+            </div>
+          </div>
+
+          <button onclick="selectServiceForBooking('${s.id}')" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-indigo-600 dark:bg-slate-800 dark:hover:bg-indigo-600 text-white text-xs font-extrabold transition cursor-pointer">
+            Book This Service →
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function selectServiceForBooking(serviceId) {
+      const srv = SERVICES_DATA.find(s => s.id === serviceId);
+      if (!srv) return;
+      const sel = document.getElementById("cust-service");
+      sel.value = srv.title;
+      document.getElementById("cust-pay-amount").value = srv.fee;
+      setUpiAmount(srv.fee);
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+      showToast(`Selected "${srv.title}" (₹${srv.fee})`, "info");
+    }
+
+    function selectServiceForBooking(title, fee) {
+      const sel = document.getElementById("cust-service");
+      for (let opt of sel.options) {
+        if (opt.value.toLowerCase().includes(title.split(" ")[0].toLowerCase())) {
+          sel.value = opt.value;
+          break;
+        }
+      }
+      document.getElementById("cust-pay-amount").value = fee;
+      setUpiAmount(fee);
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+      showToast(`Selected "${title}" (₹${fee})`, "info");
+    }
+
+    // 3. Check Status ('सेवा क्या थी' & 'कितने दिन पहले दिया था')
+    function calculateElapsedBadge(record) {
+      const subTime = record.submittedAt ? new Date(record.submittedAt).getTime() : NaN;
+      if (isNaN(subTime)) {
+        return {
+          badgeText: "हाल ही में दिया गया",
+          subText: record.submittedLabel || record.updated || "Recorded"
+        };
+      }
+      const diffMs = Math.max(0, Date.now() - subTime);
+      const diffHours = Math.floor(diffMs / (1000 * 60 * 60));
+      const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+
+      let badgeText = "";
+      if (diffDays === 0) {
+        badgeText = diffHours <= 1 ? "आज ही दिया गया (Just Today)" : `आज ${diffHours} घंटे पहले दिया था`;
+      } else if (diffDays === 1) {
+        badgeText = "कल दिया था (1 दिन पहले)";
+      } else if (diffDays < 7) {
+        badgeText = `${diffDays} दिन पहले दिया था (${diffDays} days ago)`;
+      } else {
+        const weeks = Math.floor(diffDays / 7);
+        const remDays = diffDays % 7;
+        badgeText = remDays > 0
+          ? `${diffDays} दिन (${weeks} सप्ताह ${remDays} दिन) पहले दिया था`
+          : `${diffDays} दिन (${weeks} सप्ताह) पहले दिया था`;
+      }
+
+      const formattedDate = new Date(subTime).toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata",
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true
+      });
+
+      return { badgeText, subText: formattedDate };
+    }
+
+    function quickFillToken(val) {
+      document.getElementById("track-input").value = val;
+      checkApplicationStatus();
+    }
+
+    function checkApplicationStatus() {
+      const q = (document.getElementById("track-input").value || "").trim().toLowerCase();
+      const box = document.getElementById("track-result-box");
+      if (!q) {
+        showToast("Please enter a Token Number or Mobile Number.", "error");
+        return;
+      }
+
+      const matches = tokensList.filter(t =>
+        t.token.toLowerCase() === q || (t.phone && t.phone.toLowerCase() === q)
+      );
+
+      box.classList.remove("hidden");
+
+      if (matches.length === 0) {
+        box.innerHTML = `
+          <div class="p-5 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 text-center space-y-2">
+            <div class="text-2xl">🔎</div>
+            <div class="text-sm font-extrabold text-rose-800 dark:text-rose-200">कोई रिकॉर्ड नहीं मिला ("${q.toUpperCase()}")</div>
+            <p class="text-xs text-rose-700 dark:text-rose-300">कृपया सही Token No. (जैसे CSC-101) या 10-अंकों का मोबाइल नंबर डालें, या WhatsApp पर पूछें।</p>
+          </div>
+        `;
+        return;
+      }
+
+      box.innerHTML = matches.map(rec => {
+        const elapsed = calculateElapsedBadge(rec);
+        const st = rec.status || "In Progress";
+        const isDone = st === "Completed";
+        const isReady = st === "Ready for Pickup";
+
+        const statusBadgeCls = isDone
+          ? "bg-emerald-600 text-white"
+          : isReady
+            ? "bg-amber-500 text-slate-950"
+            : "bg-indigo-600 text-white";
+
+        const progressPct = isDone ? "100%" : isReady ? "75%" : "40%";
+
+        const askWaMsg = `🙏 नमस्ते Akhilesh Yadav जी (CSC 24×7),\nमैं अपने आवेदन का अपडेट जानना चाहता/चाहती हूँ:\n🎫 Token: *${rec.token}*\n🛠️ सेवा: *${rec.service}*\n⏳ जमा समय: *${elapsed.badgeText}* (${elapsed.subText})\nकृपया वर्तमान स्थिति बताएं।`;
+
+        return `
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-4">
+            <!-- Header Row -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200 dark:border-slate-700">
+              <div class="flex items-center gap-2.5">
+                <span class="px-3 py-1 rounded-lg bg-slate-900 dark:bg-slate-950 text-white font-mono text-xs font-extrabold">${rec.token}</span>
+                <div>
+                  <div class="text-sm sm:text-base font-black text-slate-900 dark:text-white">${rec.name}</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400">📞 ${rec.phone}</div>
+                </div>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold ${statusBadgeCls}">
+                ${isDone ? "✅ Completed" : isReady ? "📦 Ready for Pickup" : "⏳ In Progress"}
+              </span>
+            </div>
+
+            <!-- Highlighted Cards: 'सेवा क्या थी' & 'कितने दिन पहले दिया था' -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-800/70">
+                <div class="text-[11px] font-extrabold uppercase text-indigo-600 dark:text-indigo-400">🛠️ सेवा क्या थी (Service Applied)</div>
+                <div class="text-sm sm:text-base font-black text-slate-900 dark:text-white mt-1">${rec.service}</div>
+                <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">अनुमानित समय: ${rec.expectedDays || "2–7 Working Days"}</div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-amber-300 dark:border-amber-800/70">
+                <div class="text-[11px] font-extrabold uppercase text-amber-700 dark:text-amber-400">⏳ कितने दिन पहले दिया था (Submitted Ago)</div>
+                <div class="text-sm sm:text-base font-black text-amber-900 dark:text-amber-200 mt-1">${elapsed.badgeText}</div>
+                <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">जमा तारीख: ${elapsed.subText}</div>
+              </div>
+            </div>
+
+            <!-- 3-Stage Progress Bar -->
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-[11px] font-bold text-slate-500 dark:text-slate-400">
+                <span class="text-emerald-600 dark:text-emerald-400">1. Submitted</span>
+                <span class="${isReady || isDone ? 'text-emerald-600 dark:text-emerald-400' : 'text-indigo-600'}">2. Processing / Ready</span>
+                <span class="${isDone ? 'text-emerald-600 dark:text-emerald-400' : ''}">3. Delivered</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                <div class="h-full bg-emerald-500 rounded-full transition-all duration-500" style="width:${progressPct}"></div>
+              </div>
+            </div>
+
+            <!-- Payment, Remarks & WhatsApp Inquiry -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-slate-200 dark:border-slate-700 text-xs">
+              <div class="space-y-0.5 text-slate-600 dark:text-slate-300">
+                <div><strong>Payment:</strong> ${rec.payMode || "Pay at Shop"} (₹${rec.amount || 0}) ${rec.utr ? `• UTR: <code class="font-mono font-bold">${rec.utr}</code>` : ""}</div>
+                ${rec.remarks ? `<div><strong>VLE Note:</strong> ${rec.remarks}</div>` : ""}
+              </div>
+              <a href="https://wa.me/917903863626?text=${encodeURIComponent(askWaMsg)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold shrink-0 transition">
+                <span>💬</span>
+                <span>Ask Update on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function toggleVleAdmin() {
+      vleAdminOpen = !vleAdminOpen;
+      const panel = document.getElementById("vle-admin-panel");
+      const label = document.getElementById("vle-admin-label");
+      if (vleAdminOpen) {
+        panel.classList.remove("hidden");
+        label.textContent = "VLE Admin Update: ON";
+      } else {
+        panel.classList.add("hidden");
+        label.textContent = "VLE Admin Update: OFF";
+      }
+    }
+
+    function updateTokenStatusByAdmin() {
+      const tok = (document.getElementById("admin-token").value || "").trim().toUpperCase();
+      const st = document.getElementById("admin-status").value;
+      const rem = (document.getElementById("admin-remarks").value || "").trim();
+
+      const idx = tokensList.findIndex(t => t.token.toUpperCase() === tok);
+      if (idx === -1) {
+        showToast(`Token ${tok} not found.`, "error");
+        return;
+      }
+
+      tokensList[idx].status = st;
+      if (rem) tokensList[idx].remarks = rem;
+      tokensList[idx].updated = "Just now";
+      localStorage.setItem(KEY_TOKENS, JSON.stringify(tokensList));
+
+      pushRecordToGoogleSheet({ Token: tok, Status: st, Remarks: rem });
+      document.getElementById("track-input").value = tok;
+      checkApplicationStatus();
+      showToast(`✅ Token ${tok} updated to "${st}"`, "success");
+    }
+
+    // 4. UPI Payment & Dynamic QR Code
+    function setUpiAmount(amt) {
+      document.getElementById("upi-amount-input").value = amt;
+      refreshUpiQr();
+    }
+
+    function saveVleUpiId() {
+      const id = document.getElementById("vle-upi-id").value.trim() || "7903863626@ybl";
+      localStorage.setItem(KEY_UPI_ID, id);
+      refreshUpiQr();
+      showToast("VLE UPI ID updated!", "success");
+    }
+
+    function refreshUpiQr() {
+      const upiId = (document.getElementById("vle-upi-id").value || "7903863626@ybl").trim();
+      const amt = Math.max(1, Number(document.getElementById("upi-amount-input").value) || 100);
+      document.getElementById("upi-id-display").textContent = upiId;
+      document.getElementById("upi-btn-amt").textContent = amt;
+
+      const upiUri = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent("Akhilesh Yadav CSC")}&am=${amt}&cu=INR`;
+      document.getElementById("upi-deep-link").href = upiUri;
+      document.getElementById("upi-qr-img").src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(upiUri)}`;
+    }
+
+    function copyUpiId() {
+      const id = document.getElementById("vle-upi-id").value.trim();
+      copyTextSafe(id, `Copied UPI ID: ${id}`);
+    }
+
+    // 5. WhatsApp Booking & Document Upload Slots
+    function syncServiceFeeToBooking() {
+      const val = document.getElementById("cust-service").value;
+      const srv = SERVICES_DATA.find(s => s.title === val);
+      if (srv) {
+        document.getElementById("cust-pay-amount").value = srv.fee;
+        setUpiAmount(srv.fee);
+      }
+    }
+
+    function toggleUtrField() {
+      const mode = document.getElementById("cust-pay-mode").value;
+      const wrap = document.getElementById("utr-field-wrap");
+      const utrInput = document.getElementById("cust-utr");
+      if (mode === "Paid via UPI") {
+        wrap.classList.remove("hidden");
+        utrInput.required = true;
+      } else {
+        wrap.classList.add("hidden");
+        utrInput.required = false;
+      }
+    }
+
+    function renderDocUploadSlots() {
+      const container = document.getElementById("doc-upload-slots");
+      const count = Object.values(attachedDocs).filter(Boolean).length;
+      document.getElementById("docs-selected-counter").textContent = `${count} / 4 Selected`;
+
+      container.innerHTML = DOC_SLOT_DEFS.map(slot => {
+        const fileObj = attachedDocs[slot.key];
+        if (fileObj) {
+          return `
+            <div class="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 flex flex-col justify-between text-center space-y-1.5">
+              ${fileObj.previewUrl ? `<img src="${fileObj.previewUrl}" alt="${slot.label}" class="w-full h-12 object-cover rounded-lg" />` : `<div class="text-xl py-1">📄</div>`}
+              <div class="text-[11px] font-extrabold text-emerald-900 dark:text-emerald-200 truncate">${fileObj.name}</div>
+              <button type="button" onclick="removeDocSlot('${slot.key}')" class="text-[10px] font-bold text-rose-600 hover:underline cursor-pointer">✕ Remove</button>
+            </div>
+          `;
+        }
+        return `
+          <label class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-dashed border-slate-300 dark:border-slate-600 hover:border-indigo-500 flex flex-col items-center justify-center text-center cursor-pointer transition">
+            <span class="text-xl mb-1">${slot.icon}</span>
+            <span class="text-[11px] font-bold text-slate-700 dark:text-slate-300">${slot.label}</span>
+            <span class="text-[10px] text-indigo-600 dark:text-indigo-400 font-semibold mt-0.5">+ Select File</span>
+            <input type="file" accept="image/*,.pdf" class="hidden" onchange="handleDocFileSelect(event, '${slot.key}', '${slot.label}')" />
+          </label>
+        `;
+      }).join("");
+    }
+
+    function handleDocFileSelect(e, key, label) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const sizeKb = Math.max(1, Math.round(file.size / 1024)) + " KB";
+      const previewUrl = file.type.startsWith("image/") ? URL.createObjectURL(file) : null;
+      attachedDocs[key] = { label, name: file.name, size: sizeKb, previewUrl };
+      renderDocUploadSlots();
+    }
+
+    function removeDocSlot(key) {
+      attachedDocs[key] = null;
+      renderDocUploadSlots();
+    }
+
+    function submitWhatsAppBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById("cust-name").value.trim();
+      const phone = document.getElementById("cust-phone").value.trim();
+      const service = document.getElementById("cust-service").value;
+      const village = document.getElementById("cust-village").value.trim() || "Dhamar, Ara";
+      const note = document.getElementById("cust-note").value.trim();
+      const payMode = document.getElementById("cust-pay-mode").value;
+      const payAmount = Number(document.getElementById("cust-pay-amount").value) || 0;
+      const utr = document.getElementById("cust-utr").value.trim();
+
+      const selectedFiles = Object.values(attachedDocs).filter(Boolean);
+      const docsSummaryText = selectedFiles.length > 0
+        ? selectedFiles.map((d, i) => `  ${i + 1}. ${d.label} — ${d.name} (${d.size})`).join("\n")
+        : "  • अभी कोई फाइल नहीं चुनी गई (मैं WhatsApp पर फोटो भेज रहा/रही हूँ)";
+
+      const newToken = "CSC-" + Math.floor(105 + Math.random() * 894);
+      const nowObj = new Date();
+      const nowIso = nowObj.toISOString();
+      const nowStamp = nowObj.toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata",
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true
+      });
+
+      const historyRecord = {
+        id: "hist-" + Date.now(),
+        token: newToken,
+        timestamp: nowStamp,
+        submittedAt: nowIso,
+        name,
+        phone,
+        village,
+        service,
+        payMode,
+        amount: payAmount,
+        utr: payMode === "Paid via UPI" ? utr : "",
+        docsCount: selectedFiles.length
+      };
+
+      bookingHistory.unshift(historyRecord);
+      localStorage.setItem(KEY_HISTORY, JSON.stringify(bookingHistory));
+
+      tokensList.unshift({
+        token: newToken,
+        name,
+        phone,
+        service,
+        expectedDays: "2–7 Working Days",
+        submittedAt: nowIso,
+        submittedLabel: nowStamp,
+        payMode,
+        amount: payAmount,
+        utr: payMode === "Paid via UPI" ? utr : "",
+        status: "In Progress",
+        remarks: note,
+        updated: nowStamp
+      });
+      localStorage.setItem(KEY_TOKENS, JSON.stringify(tokensList));
+      renderBookingHistory();
+
+      pushRecordToGoogleSheet({
+        Token: newToken,
+        Date: nowStamp,
+        Name: name,
+        Phone: phone,
+        Service: service,
+        PaymentMode: payMode,
+        Amount: payAmount,
+        UTR: payMode === "Paid via UPI" ? utr : "",
+        Documents: `${selectedFiles.length} File(s)`,
+        Status: "In Progress",
+        Remarks: note
+      });
+
+      const payLine = payMode === "Paid via UPI"
+        ? `✅ *Paid via UPI* (₹${payAmount} | UTR: ${utr})`
+        : `🏪 *Pay at Shop* (Est. Fee: ₹${payAmount})`;
+
+      const waMessage =
+`🙏 *नमस्ते Akhilesh Yadav जी (CSC 24×7 — Har Seva, Har Pal | Dhamar, Ara)*
+मुझे एक ऑनलाइन सेवा बुक करनी है:
+
+🎫 *Token No:* ${newToken}
+👤 *नाम:* ${name}
+📞 *मोबाइल:* ${phone}
+📍 *पता:* ${village}
+🛠️ *सेवा:* *${service}*
+💳 *भुगतान स्थिति:* ${payLine}
+${note ? `📝 *विवरण:* ${note}\n` : ""}
+📎 *अटैच किए गए दस्तावेज़ (${selectedFiles.length} Files):*
+${docsSummaryText}
+
+_(कृपया आगे की प्रक्रिया बताएं — मैं चुनी हुई फाइलें नीचे WhatsApp पर भेज रहा/रही हूँ)_`;
+
+      window.open(`https://wa.me/917903863626?text=${encodeURIComponent(waMessage)}`, "_blank", "noopener,noreferrer");
+      showToast(`📲 Token ${newToken} saved & opening WhatsApp!`, "success");
+    }
+
+    // 6. Booking & Payment History
+    function renderBookingHistory() {
+      const container = document.getElementById("history-list");
+      const query = (document.getElementById("hist-search").value || "").trim().toLowerCase();
+      const statusFilter = document.getElementById("hist-status-filter").value;
+
+      const filtered = bookingHistory.filter(item => {
+        const matchStatus = statusFilter === "ALL" || item.payMode === statusFilter;
+        const matchQuery = !query ||
+          item.name.toLowerCase().includes(query) ||
+          item.token.toLowerCase().includes(query) ||
+          item.phone.toLowerCase().includes(query) ||
+          item.service.toLowerCase().includes(query) ||
+          (item.utr && item.utr.toLowerCase().includes(query));
+        return matchStatus && matchQuery;
+      });
+
+      document.getElementById("hist-total-count").textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+            कोई बुकिंग या पेमेंट रिकॉर्ड नहीं मिला। ऊपर फॉर्म भरकर नई बुकिंग करें।
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const isPaid = item.payMode === "Paid via UPI";
+        const badgeCls = isPaid
+          ? "bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:border-emerald-800"
+          : "bg-amber-100 text-amber-800 border-amber-200 dark:bg-amber-950 dark:text-amber-300 dark:border-amber-800";
+
+        return `
+          <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex items-center flex-wrap gap-2">
+                <span class="font-mono text-xs font-extrabold px-2.5 py-0.5 rounded bg-indigo-600 text-white">${item.token}</span>
+                <span class="text-sm font-extrabold text-slate-900 dark:text-white">${item.name}</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">(${item.phone})</span>
+                <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold border ${badgeCls}">
+                  ${isPaid ? `✅ Paid ₹${item.amount}` : `🏪 Pay at Shop (₹${item.amount})`}
+                </span>
+              </div>
+              <div class="text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200">🛠️ ${item.service}</div>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400">
+                <span>🕒 ${item.timestamp}</span>
+                <span>📍 ${item.village}</span>
+                ${item.utr ? `<span class="font-mono font-bold text-emerald-700 dark:text-emerald-400">UTR: ${item.utr}</span>` : ""}
+                <span>📎 ${item.docsCount} Doc(s)</span>
+              </div>
+            </div>
+
+            <div class="flex items-center flex-wrap gap-2 shrink-0">
+              <button onclick="quickFillToken('${item.token}'); document.getElementById('tracker').scrollIntoView({behavior:'smooth'});" class="px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer">
+                🔍 Track
+              </button>
+              <button onclick="resendHistoryReceipt('${item.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">
+                💬 Resend Receipt
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function resendHistoryReceipt(id) {
+      const item = bookingHistory.find(h => h.id === id);
+      if (!item) return;
+      const receiptMsg =
+`🧾 *CSC 24×7 — Har Seva, Har Pal | Official Receipt*
+📍 *Dhamar, Ara Muffasil, Bhojpur*
+🎫 *Token No:* ${item.token}
+👤 *Customer:* ${item.name} (${item.phone})
+🛠️ *Service:* ${item.service}
+💳 *Payment:* ${item.payMode} — ₹${item.amount}${item.utr ? ` (UTR: ${item.utr})` : ""}
+🕒 *Booked On:* ${item.timestamp}
+
+_VLE: Akhilesh Yadav (CSC ID: 271723160010) | Helpline: 7903863626_`;
+
+      window.open(`https://wa.me/917903863626?text=${encodeURIComponent(receiptMsg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function exportHistoryCsv() {
+      if (bookingHistory.length === 0) {
+        showToast("No records to export.", "error");
+        return;
+      }
+      const headers = ["Token", "Timestamp", "Customer Name", "Mobile", "Village", "Service", "Payment Mode", "Amount", "UTR", "Docs"];
+      const rows = bookingHistory.map(h => [
+        h.token, h.timestamp, h.name, h.phone, h.village, h.service, h.payMode, h.amount, h.utr || "N/A", h.docsCount
+      ].map(v => `"${String(v).replace(/"/g, '""')}"`).join(","));
+
+      const csv = "data:text/csv;charset=utf-8," + [headers.join(","), ...rows].join("\n");
+      const link = document.createElement("a");
+      link.setAttribute("href", encodeURI(csv));
+      link.setAttribute("download", `CSC24x7_Dhamar_History_${formatDateKey(new Date())}.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast("📥 CSV file exported!", "success");
+    }
+
+    function clearBookingHistory() {
+      bookingHistory = [];
+      localStorage.setItem(KEY_HISTORY, JSON.stringify([]));
+      renderBookingHistory();
+      showToast("🗑️ Local history cleared.", "info");
+    }
+
+    // 7. Google Sheets Cloud Sync
+    function openCloudSyncModal() {
+      document.getElementById("google-sheet-url-input").value = localStorage.getItem(KEY_SHEET_URL) || "";
+      document.getElementById("cloud-sync-modal").classList.remove("hidden");
+    }
+
+    function closeCloudSyncModal() {
+      document.getElementById("cloud-sync-modal").classList.add("hidden");
+    }
+
+    function updateCloudBadge() {
+      const url = localStorage.getItem(KEY_SHEET_URL);
+      document.getElementById("cloud-badge-text").textContent = url ? "Live" : "Sync";
+    }
+
+    function saveGoogleSheetUrl() {
+      const url = document.getElementById("google-sheet-url-input").value.trim();
+      localStorage.setItem(KEY_SHEET_URL, url);
+      updateCloudBadge();
+      closeCloudSyncModal();
+      if (url) syncFromGoogleSheet(true);
+      else showToast("Cloud Sync URL cleared.", "info");
+    }
+
+    function copyAppsScriptCode() {
+      const code = document.getElementById("apps-script-code").textContent;
+      copyTextSafe(code, "📋 Google Apps Script copied!");
+    }
+
+    async function pushRecordToGoogleSheet(payload) {
+      const url = localStorage.getItem(KEY_SHEET_URL);
+      if (!url) return;
+      try {
+        await fetch(url, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+      } catch {}
+    }
+
+    async function syncFromGoogleSheet(notify = false) {
+      const url = localStorage.getItem(KEY_SHEET_URL);
+      if (!url) {
+        if (notify) openCloudSyncModal();
+        return;
+      }
+      try {
+        const res = await fetch(url);
+        const data = await res.json();
+        if (Array.isArray(data.records) && data.records.length > 0) {
+          data.records.forEach(r => {
+            if (!r.Token) return;
+            const existing = tokensList.find(t => t.token === r.Token);
+            if (existing) {
+              if (r.Status) existing.status = r.Status;
+              if (r.Remarks) existing.remarks = r.Remarks;
+            } else {
+              tokensList.unshift({
+                token: r.Token,
+                name: r.Name || "Customer",
+                phone: String(r.Phone || ""),
+                service: r.Service || "CSC Service",
+                submittedAt: new Date().toISOString(),
+                submittedLabel: r.Date || "Synced",
+                payMode: r.PaymentMode || "Pay at Shop",
+                amount: Number(r.Amount) || 0,
+                utr: r.UTR || "",
+                status: r.Status || "In Progress",
+                remarks: r.Remarks || ""
+              });
+            }
+          });
+          localStorage.setItem(KEY_TOKENS, JSON.stringify(tokensList));
+          if (notify) showToast("☁️ Synced with Google Sheet!", "success");
+        }
+      } catch {
+        if (notify) showToast("⚠️ Could not fetch from Google Sheet URL.", "error");
+      }
+    }
+
+    // 8. Custom Logo Uploader
+    function openLogoCustomizerModal() {
+      document.getElementById("logo-modal").classList.remove("hidden");
+    }
+
+    function closeLogoCustomizerModal() {
+      document.getElementById("logo-modal").classList.add("hidden");
+    }
+
+    function handleCustomLogoUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const dataUrl = reader.result;
+        localStorage.setItem(KEY_CUSTOM_LOGO, dataUrl);
+        applyCustomLogoToSlots(dataUrl);
+        showToast("🖼️ Custom logo updated across site!", "success");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function applyCustomLogoToSlots(src) {
+      ["nav-logo-slot", "hero-logo-slot", "footer-logo-slot"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = `<img src="${src}" alt="CSC 24x7 Logo" class="w-full h-full object-cover" />`;
+      });
+    }
+
+    function resetCustomLogo() {
+      localStorage.removeItem(KEY_CUSTOM_LOGO);
+      location.reload();
+    }
+
+    function handleVlePhotoUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const dataUrl = reader.result;
+        try {
+          localStorage.setItem(KEY_VLE_PHOTO, dataUrl);
+        } catch {}
+        const photoEl = document.getElementById("vle-profile-photo");
+        const resetBtn = document.getElementById("reset-vle-photo-btn");
+        if (photoEl) photoEl.src = dataUrl;
+        if (resetBtn) resetBtn.classList.remove("hidden");
+        showToast("📸 VLE Profile Photo attached!", "success");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetVlePhoto() {
+      localStorage.removeItem(KEY_VLE_PHOTO);
+      const photoEl = document.getElementById("vle-profile-photo");
+      const resetBtn = document.getElementById("reset-vle-photo-btn");
+      if (photoEl) photoEl.src = "akhilesh-yadav.jpg";
+      if (resetBtn) resetBtn.classList.add("hidden");
+      showToast("↺ Default photo path restored.", "info");
+    }
+
+    // 9. Theme & Language Toggles
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle("dark");
+      document.getElementById("theme-icon").textContent = isDark ? "☀️" : "🌙";
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === "hi" ? "en" : "hi";
+      const dict = {
+        hi: {
+          heroTitle: "CSC 24×7 — हर सेवा, हर पल आपके साथ",
+          heroSubtitle: "घर बैठे अपने दस्तावेज़ (Documents) चेक करें, ऑनलाइन UPI पेमेंट करें, और सीधे WhatsApp पर अपनी सेवा बुक करें। PAN कार्ड, जाति/आय/निवास प्रमाण पत्र, आयुष्मान कार्ड, VKSU कॉलेज फॉर्म व बैंकिंग सेवाएं।",
+          btnHeroBook: "WhatsApp पर बुक करें",
+          btnHeroTrack: "आवेदन स्टेटस देखें",
+          aboutTitle: "नमस्ते! मैं अखिलेश यादव — आपका विश्वसनीय CSC & Digital Seva साथी",
+          aboutPara1: "मैं अखिलेश यादव (Akhilesh Yadav), ग्राम धमार, आरा मुफस्सिल, भोजपुर (बिहार - 802156) स्थित अधिकृत CSC 24×7 — हर सेवा, हर पल (Common Service Center | CSC ID: 271723160010) का संचालक (VLE) हूँ। हमारा मुख्य उद्देश्य ग्रामीण एवं शहरी नागरिकों को सभी सरकारी, बैंकिंग, शैक्षणिक और डिजिटल सेवाएं एक ही छत के नीचे पूरी पारदर्शिता, सही मार्गदर्शन और तेज़ गति से उपलब्ध कराना है।",
+          aboutPara2: "हमारे केंद्र पर बिहार सरकार की RTPS सेवाएं (जाति, आय, निवास, OBC/NCL, EWS, आचरण प्रमाण पत्र), बिहार भूमि (रसीद, दाखिल-खारिज, LPC), राशन कार्ड, आयुष्मान भारत कार्ड, PAN कार्ड, VKSU आरा कॉलेज व सरकारी नौकरी के ऑनलाइन फॉर्म, तथा AEPS आधार बैंकिंग और PF निकासी का कार्य पूरी जिम्मेदारी और गोपनीयता के साथ किया जाता है।",
+          secServicesTitle: "📋 सेवाएं और ज़रूरी दस्तावेज़ (Services & Document Checklist)",
+          secTrackerTitle: "🔍 आवेदन का स्टेटस और समय देखें (Check Status)",
+          secPaymentTitle: "💳 ऑनलाइन UPI पेमेंट (Scan & Pay)",
+          secBookingTitle: "💬 WhatsApp बुकिंग और दस्तावेज़ अपलोड",
+          secHistoryTitle: "🧾 बुकिंग और पेमेंट हिस्ट्री (Booking & Payment History)"
+        },
+        en: {
+          heroTitle: "CSC 24×7 — Every Service, Every Moment With You",
+          heroSubtitle: "Check required documents from home, pay online via UPI, and book your service directly on WhatsApp. PAN Card, RTPS Certificates, Ayushman Card, VKSU College Forms & Banking.",
+          btnHeroBook: "Book on WhatsApp",
+          btnHeroTrack: "Check Application Status",
+          aboutTitle: "Namaste! I am Akhilesh Yadav — Your Trusted CSC & Digital Seva VLE",
+          aboutPara1: "I am Akhilesh Yadav, Village Level Entrepreneur (VLE) operating the authorized CSC 24×7 — Har Seva, Har Pal (Common Service Center | CSC ID: 271723160010) at Dhamar, Ara Muffasil, Bhojpur, Bihar - 802156. Our mission is to deliver transparent, fast, and reliable government, banking, educational, and citizen-centric digital services under one roof.",
+          aboutPara2: "At our center, we assist citizens with Bihar RTPS Certificates (Caste, Income, Residence, OBC/NCL, EWS, Character), Bihar Bhumi (Land Receipt, Mutation, LPC), Ration Card, Ayushman Bharat Card, PAN Card, VKSU Ara College & Sarkari Naukri Forms, AEPS Aadhaar Banking, and EPFO/PF withdrawals with complete accuracy and privacy.",
+          secServicesTitle: "📋 Services & Required Document Checklist",
+          secTrackerTitle: "🔍 Check Application Status & Elapsed Days",
+          secPaymentTitle: "💳 Online UPI Payment (Scan & Pay)",
+          secBookingTitle: "💬 WhatsApp Booking & Document Upload",
+          secHistoryTitle: "🧾 Booking & Payment History"
+        }
+      }[currentLang];
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      showToast(currentLang === "hi" ? "भाषा: हिंदी सक्रिय" : "Language: English Active", "info");
+    }
+
+    // Utilities
+    function copyTextSafe(text, msg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(msg, "success");
+      } catch {
+        showToast("Copy failed.", "error");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function showToast(msg, type = "info") {
+      const box = document.getElementById("toast-container");
+      const el = document.createElement("div");
+      const bg = {
+        success: "bg-emerald-600 text-white",
+        error: "bg-rose-600 text-white",
+        info: "bg-slate-800 text-white dark:bg-slate-700"
+      }[type] || "bg-slate-800 text-white";
+
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg text-xs font-bold flex items-center justify-between gap-2 ${bg}`;
+      el.innerHTML = `<span>${msg}</span><button onclick="this.parentElement.remove()" class="opacity-75 hover:opacity-100">✕</button>`;
+      box.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        el.style.transition = "opacity 0.25s";
+        setTimeout(() => el.remove(), 250);
+      }, 3400);
+    }
+
+    init();
+  </script>
+</body>
+</html>
